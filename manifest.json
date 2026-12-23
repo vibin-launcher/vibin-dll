@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.23.2242",
+  "version": "2026.12.23.2343",
   "files": {
     "discord-rpc.dll": {
       "sha256": "7767e31eacadbcea2d856b3719f04575fefa81d8023425a8391529e00ddae70c",
@@ -18,8 +18,8 @@
       "size": 7770112
     },
     "PotassiumClient.dll": {
-      "sha256": "2cdfe0e0fac581873423383356278a108f78919134efb2b69d49066e4c9c81ba",
-      "size": 2650112
+      "sha256": "493d3e7775df9e916bca9013e81f6ffe8485c58d9575626e1ed94f9db97485f5",
+      "size": 2666496
     },
     "Tellurium.dll": {
       "sha256": "53bdeddb4ddc4aeae5df8852fceae0325f61715ceebc25820cbdd97a9f4e7a04",
@@ -29,6 +29,6 @@
   "signature": {
     "alg": "ES256",
     "keyId": "vibin-2026",
-    "sig": "4ewGnYgNBUpObggfkLYBFkcqIyrNP8_jLPlcdyg08db30KVDM_0cns6Fv5L_wE1uvJ_U4-ljmlVaWLr8EPW-3A"
+    "sig": "_8zmgTMGyhWwlGCeavV95IPcG8RG2yYnMZ0Dxb4vTfZN9iJEOq9xAZ1FFgBW7J6p7U34swTljgX2-uzeLpW3NQ"
   }
 }
